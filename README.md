@@ -1,32 +1,19 @@
-# Haven Hotel Booking System
+# PrimeEstate Real Estate Management System
 
-Django + Python hotel booking project.
+Django starter project for real-estate agencies.
 
-## Run on Windows
-1. Install Python and VS Code.
-2. Open this folder in VS Code, then open Terminal.
+Features: dashboard, property listings, property images, customer records, rental payments, inquiries, search, and Django admin.
+
+## Windows setup
+1. Extract the ZIP.
+2. Open Terminal in this folder.
 3. Run:
+   py -m venv venv
+   venv\Scripts\activate
+   pip install -r requirements.txt
+   py manage.py migrate
+   py manage.py createsuperuser
+   py manage.py runserver
+4. Visit http://127.0.0.1:8000/ (admin: /admin/).
 
-```bash
-py -m venv venv
-venv\\Scripts\\activate
-pip install -r requirements.txt
-py manage.py migrate
-py manage.py createsuperuser
-py manage.py runserver
-```
-
-4. Open http://127.0.0.1:8000/
-5. Open http://127.0.0.1:8000/admin/ to add rooms and manage bookings.
-
-## GitHub
-Extract this ZIP first. In the extracted project folder run:
-
-```bash
-git init
-git add .
-git commit -m "Add hotel booking system"
-git branch -M main
-git remote add origin https://github.com/rayaansaciidcabdullahi-collab/django-project.git
-git push -u origin main
-```
+This is a demonstration starter. Before real commercial use, add production security, role permissions, audit logs, backups, privacy controls, and professional testing.
